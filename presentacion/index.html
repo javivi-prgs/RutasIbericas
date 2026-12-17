@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>iberyRoad · Presentación</title>
+    <link rel="icon" type="image/png" href="../media/logo_64x64.png" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="toolbar">
+      <div class="toolbar-brand">
+        <img src="../media/logo_64x64.png" alt="iberyRoad" />
+        <strong>iberyRoad</strong>
+        <span>Rutas Ibéricas → Digital</span>
+      </div>
+
+      <div class="toolbar-actions">
+        <select id="slideSelect" class="slide-select" aria-label="Ir a diapositiva"></select>
+        <span id="slideCounter" class="slide-counter">01 / 12</span>
+        <button id="btnPrev" class="btn" type="button" title="Anterior">←</button>
+        <button id="btnNext" class="btn" type="button" title="Siguiente">→</button>
+        <button id="btnView" class="btn" type="button">Una vista</button>
+        <button id="btnPresent" class="btn btn-primary" type="button">Presentar</button>
+        <button id="btnPdf" class="btn btn-pdf" type="button">Descargar PDF</button>
+      </div>
+    </header>
+
+    <main id="deck" class="deck">
+      <!-- 00 · Portada -->
+      <section class="slide slide-cover is-active" data-title="Portada · iberyRoad">
+        <div class="cover-beams" aria-hidden="true">
+          <svg viewBox="0 0 1280 720" preserveAspectRatio="none">
+            <polygon points="820,0 1280,0 1280,720 670,720" fill="#0B1736" />
+            <polygon points="785,0 820,0 670,720 635,720" fill="#1254E6" />
+            <polygon points="762,0 778,0 628,720 612,720" fill="#FF8C00" />
+            <polygon points="1090,0 1280,0 1280,260" fill="#1254E6" opacity="0.22" />
+            <polygon points="940,720 1280,380 1280,720" fill="#FF8C00" opacity="0.16" />
+          </svg>
+        </div>
+
+        <div class="cover-layout">
+          <div class="cover-logo-zone">
+            <img src="../media/logo_combinado_vertical.jpg" alt="iberyRoad" />
+          </div>
+
+          <div class="cover-hero-zone">
+            <div class="cover-tag">Proyecto Final · Empresa 07</div>
+            <img class="cover-wordmark" src="../media/solo_letras_blanco.png" alt="iberyRoad" />
+            <p class="cover-desc">
+              Transformación digital integral del transporte regional de mercancías en Zaragoza.
+            </p>
+            <div class="cover-credits">
+              <div><strong>Equipo</strong> Javier Antón · Javier Fernández · Pablo Luz</div>
+              <div><strong>Curso</strong> 2º DAM A · 2026/2027</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 01 · Historia y contexto -->
+      <section class="slide" data-title="Historia y contexto">
+        <div class="slide-head">
+          <div>
+            <div class="slide-meta">
+              <span>Sesión 01</span>
+              <span>/</span>
+              <span>La empresa antes</span>
+            </div>
+            <h2 class="slide-title">Historia y contexto</h2>
+          </div>
+          <div class="slide-index">01</div>
+        </div>
+
+        <div class="slide-body">
+          <div class="swiss-split">
+            <div>
+              <div class="zone-label">Origen y situación inicial</div>
+            </div>
+            <div>
+              <div class="zone-label">Línea del tiempo · Hitos</div>
+              <div class="timeline">
+                <div class="timeline-node"><strong>HITO 01</strong></div>
+                <div class="timeline-node"><strong>HITO 02</strong></div>
+                <div class="timeline-node"><strong>HITO 03</strong></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <footer class="slide-foot">
+          <div class="foot-brand"><img src="../media/logo_64x64.png" alt="" /><span>iberyRoad</span></div>
+          <span data-slide-num>02 / 12</span>
+        </footer>
+      </section>
+
+      <!-- 02 · Organigrama -->
+      <section class="slide" data-title="Organigrama (22 trabajadores)">
+        <div class="slide-head">
+          <div>
+            <div class="slide-meta">
+              <span>Sesión 01</span>
+              <span>/</span>
+              <span>La empresa antes</span>
+            </div>
+            <h2 class="slide-title">Organigrama de la plantilla</h2>
+          </div>
+          <div class="slide-index">02</div>
+        </div>
+
+        <div class="slide-body">
+          <div class="org-tree">
+            <div class="org-tier org-tier-1">
+              <div class="org-node lvl-1">Nivel 1 · Dirección</div>
+            </div>
+            <div class="org-tier org-tier-2">
+              <div class="org-node lvl-2">Nivel 2 · Área</div>
+              <div class="org-node lvl-2">Nivel 2 · Área</div>
+              <div class="org-node lvl-2">Nivel 2 · Área</div>
+            </div>
+            <div class="org-tier org-tier-3">
+              <div class="org-node lvl-3">Nivel 3 · Equipo</div>
+              <div class="org-node lvl-3">Nivel 3 · Equipo</div>
+              <div class="org-node lvl-3">Nivel 3 · Equipo</div>
+              <div class="org-node lvl-3">Nivel 3 · Equipo</div>
+            </div>
+          </div>
+        </div>
+
+        <footer class="slide-foot">
+          <div class="foot-brand"><img src="../media/logo_64x64.png" alt="" /><span>iberyRoad</span></div>
+          <span data-slide-num>03 / 12</span>
+        </footer>
+      </section>
+
+      <!-- 03 · Público objetivo -->
+      <section class="slide" data-title="Público objetivo actual">
+        <div class="slide-head">
+          <div>
+            <div class="slide-meta">
+              <span>Sesión 01</span>
+              <span>/</span>
+              <span>La empresa antes</span>
+            </div>
+            <h2 class="slide-title">Público objetivo actual</h2>
+          </div>
+          <div class="slide-index">03</div>
+        </div>
+
+        <div class="slide-body">
+          <div class="swiss-split">
+            <div>
+              <div class="zone-label">Tarjeta cliente tipo</div>
+            </div>
+            <div>
+              <div class="zone-label">Perfil, hábitos y necesidades</div>
+            </div>
+          </div>
+        </div>
+
+        <footer class="slide-foot">
+          <div class="foot-brand"><img src="../media/logo_64x64.png" alt="" /><span>iberyRoad</span></div>
+          <span data-slide-num>04 / 12</span>
+        </footer>
+      </section>
+
+      <!-- 04 · Ficha de empresa -->
+      <section class="slide" data-title="Ficha de empresa">
+        <div class="slide-head">
+          <div>
+            <div class="slide-meta">
+              <span>Sesión 02</span>
+              <span>/</span>
+              <span>Situación de partida</span>
+            </div>
+            <h2 class="slide-title">Ficha de empresa</h2>
+          </div>
+          <div class="slide-index">04</div>
+        </div>
+
+        <div class="slide-body">
+          <table class="spec-table">
+            <tbody>
+              <tr><th>Denominación</th><td></td></tr>
+              <tr><th>Sector y actividad</th><td></td></tr>
+              <tr><th>Ubicación</th><td></td></tr>
+              <tr><th>Plantilla</th><td></td></tr>
+              <tr><th>Procesos actuales</th><td></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <footer class="slide-foot">
+          <div class="foot-brand"><img src="../media/logo_64x64.png" alt="" /><span>iberyRoad</span></div>
+          <span data-slide-num>05 / 12</span>
+        </footer>
+      </section>
+
+      <!-- 05 · Problemas y mejoras ★ -->
+      <section class="slide" data-title="Problemas y mejoras">
+        <div class="slide-head">
+          <div>
+            <div class="slide-meta">
+              <span>Sesión 02</span>
+              <span>/</span>
+              <span class="tag-accent">Apartado argumentado</span>
+            </div>
+            <h2 class="slide-title">Problemas detectados y mejoras</h2>
+          </div>
+          <div class="slide-index">05</div>
+        </div>
+
+        <div class="slide-body">
+          <div class="matrix-5">
+            <div class="matrix-row">
+              <div class="matrix-num">01</div>
+              <div class="matrix-proc">Planificación</div>
+              <div class="matrix-cell">Problema (frases completas)</div>
+              <div class="matrix-cell">Mejora propuesta</div>
+            </div>
+            <div class="matrix-row">
+              <div class="matrix-num">02</div>
+              <div class="matrix-proc">Servicio</div>
+              <div class="matrix-cell">Problema (frases completas)</div>
+              <div class="matrix-cell">Mejora propuesta</div>
+            </div>
+            <div class="matrix-row">
+              <div class="matrix-num">03</div>
+              <div class="matrix-proc">Logística</div>
+              <div class="matrix-cell">Problema (frases completas)</div>
+              <div class="matrix-cell">Mejora propuesta</div>
+            </div>
+            <div class="matrix-row">
+              <div class="matrix-num">04</div>
+              <div class="matrix-proc">Ventas</div>
+              <div class="matrix-cell">Problema (frases completas)</div>
+              <div class="matrix-cell">Mejora propuesta</div>
+            </div>
+            <div class="matrix-row">
+              <div class="matrix-num">05</div>
+              <div class="matrix-proc">Atención al cliente</div>
+              <div class="matrix-cell">Problema (frases completas)</div>
+              <div class="matrix-cell">Mejora propuesta</div>
+            </div>
+          </div>
+        </div>
+
+        <footer class="slide-foot">
+          <div class="foot-brand"><img src="../media/logo_64x64.png" alt="" /><span>iberyRoad</span></div>
+          <span data-slide-num>06 / 12</span>
+        </footer>
+      </section>
+
+      <!-- 06 · Nueva ficha -->
+      <section class="slide" data-title="Nueva ficha · iberyRoad">
+        <div class="slide-head">
+          <div>
+            <div class="slide-meta">
+              <span>Sesión 03</span>
+              <span>/</span>
+              <span class="tag-accent">La empresa después</span>
+            </div>
+            <h2 class="slide-title">Nueva ficha: iberyRoad</h2>
+          </div>
+          <div class="slide-index">06</div>
+        </div>
+
+        <div class="slide-body">
+          <div class="swiss-cols-3">
+            <div><div class="zone-label">Identidad y sede</div></div>
+            <div><div class="zone-label">Nuevo organigrama digital</div></div>
+            <div><div class="zone-label">Nuevo público objetivo</div></div>
+          </div>
+        </div>
+
+        <footer class="slide-foot">
+          <div class="foot-brand"><img src="../media/logo_64x64.png" alt="" /><span>iberyRoad</span></div>
+          <span data-slide-num>07 / 12</span>
+        </footer>
+      </section>
+
+      <!-- 07 · Objetivos SMART -->
+      <section class="slide" data-title="Objetivos SMART">
+        <div class="slide-head">
+          <div>
+            <div class="slide-meta">
+              <span>Sesión 03</span>
+              <span>/</span>
+              <span>La empresa después</span>
+            </div>
+            <h2 class="slide-title">Objetivos SMART</h2>
+          </div>
+          <div class="slide-index">07</div>
+        </div>
+
+        <div class="slide-body">
+          <div class="swiss-cols-5">
+            <div>
+              <div class="smart-letter">S</div>
+              <div class="smart-word">Específico</div>
+            </div>
+            <div>
+              <div class="smart-letter">M</div>
+              <div class="smart-word">Medible</div>
+            </div>
+            <div>
+              <div class="smart-letter">A</div>
+              <div class="smart-word">Alcanzable</div>
+            </div>
+            <div>
+              <div class="smart-letter">R</div>
+              <div class="smart-word">Relevante</div>
+            </div>
+            <div>
+              <div class="smart-letter">T</div>
+              <div class="smart-word">Con plazo</div>
+            </div>
+          </div>
+        </div>
+
+        <footer class="slide-foot">
+          <div class="foot-brand"><img src="../media/logo_64x64.png" alt="" /><span>iberyRoad</span></div>
+          <span data-slide-num>08 / 12</span>
+        </footer>
+      </section>
+
+      <!-- 08 · Web, App y redes -->
+      <section class="slide" data-title="Web, App y redes sociales">
+        <div class="slide-head">
+          <div>
+            <div class="slide-meta">
+              <span>Sesión 03</span>
+              <span>/</span>
+              <span>La empresa después</span>
+            </div>
+            <h2 class="slide-title">Web, App y redes sociales</h2>
+          </div>
+          <div class="slide-index">08</div>
+        </div>
+
+        <div class="slide-body">
+          <div class="wireframe-grid">
+            <div class="frame-browser">
+              <div class="frame-bar">
+                <span>iberyroad.es</span>
+                <span>WEB</span>
+              </div>
+              <div class="frame-canvas">Captura / Mockup Web</div>
+            </div>
+            <div class="frame-mobile">
+              <div class="frame-bar">
+                <span>iberyRoad App</span>
+                <span>IOS · ANDROID</span>
+              </div>
+              <div class="frame-canvas">Mockup App / Redes</div>
+            </div>
+          </div>
+        </div>
+
+        <footer class="slide-foot">
+          <div class="foot-brand"><img src="../media/logo_64x64.png" alt="" /><span>iberyRoad</span></div>
+          <span data-slide-num>09 / 12</span>
+        </footer>
+      </section>
+
+      <!-- 09 · Procesos con THD ★ -->
+      <section class="slide" data-title="Procesos con THD">
+        <div class="slide-head">
+          <div>
+            <div class="slide-meta">
+              <span>Sesión 04</span>
+              <span>/</span>
+              <span class="tag-accent">Apartado argumentado</span>
+            </div>
+            <h2 class="slide-title">Procesos con THD</h2>
+          </div>
+          <div class="slide-index">09</div>
+        </div>
+
+        <div class="slide-body">
+          <div class="matrix-5">
+            <div class="matrix-row">
+              <div class="matrix-num">01</div>
+              <div class="matrix-proc">Planificación</div>
+              <div class="matrix-cell">THD aplicada</div>
+              <div class="matrix-cell">Justificación (frases completas)</div>
+            </div>
+            <div class="matrix-row">
+              <div class="matrix-num">02</div>
+              <div class="matrix-proc">Servicio</div>
+              <div class="matrix-cell">THD aplicada</div>
+              <div class="matrix-cell">Justificación (frases completas)</div>
+            </div>
+            <div class="matrix-row">
+              <div class="matrix-num">03</div>
+              <div class="matrix-proc">Logística</div>
+              <div class="matrix-cell">THD aplicada</div>
+              <div class="matrix-cell">Justificación (frases completas)</div>
+            </div>
+            <div class="matrix-row">
+              <div class="matrix-num">04</div>
+              <div class="matrix-proc">Ventas</div>
+              <div class="matrix-cell">THD aplicada</div>
+              <div class="matrix-cell">Justificación (frases completas)</div>
+            </div>
+            <div class="matrix-row">
+              <div class="matrix-num">05</div>
+              <div class="matrix-proc">Atención al cliente</div>
+              <div class="matrix-cell">THD aplicada</div>
+              <div class="matrix-cell">Justificación (frases completas)</div>
+            </div>
+          </div>
+        </div>
+
+        <footer class="slide-foot">
+          <div class="foot-brand"><img src="../media/logo_64x64.png" alt="" /><span>iberyRoad</span></div>
+          <span data-slide-num>10 / 12</span>
+        </footer>
+      </section>
+
+      <!-- 10 · Diagrama del sistema digitalizado -->
+      <section class="slide" data-title="Diagrama del sistema digitalizado">
+        <div class="slide-head">
+          <div>
+            <div class="slide-meta">
+              <span>Sesión 04</span>
+              <span>/</span>
+              <span>THD e impacto</span>
+            </div>
+            <h2 class="slide-title">Diagrama del sistema digitalizado</h2>
+          </div>
+          <div class="slide-index">10</div>
+        </div>
+
+        <div class="slide-body">
+          <div class="diagram-frame">
+            <div class="diagram-nodes">
+              <div class="diagram-box">01 · Planificación</div>
+              <div class="diagram-box">02 · Servicio</div>
+              <div class="diagram-box">03 · Logística</div>
+              <div class="diagram-box">04 · Ventas</div>
+              <div class="diagram-box">05 · Cliente</div>
+            </div>
+            <div class="diagram-feedback">Flujo circular de datos y feedback → retorno a planificación y cliente</div>
+          </div>
+        </div>
+
+        <footer class="slide-foot">
+          <div class="foot-brand"><img src="../media/logo_64x64.png" alt="" /><span>iberyRoad</span></div>
+          <span data-slide-num>11 / 12</span>
+        </footer>
+      </section>
+
+      <!-- 11 · Impacto ★ -->
+      <section class="slide" data-title="Impacto de la transformación">
+        <div class="slide-head">
+          <div>
+            <div class="slide-meta">
+              <span>Sesión 04</span>
+              <span>/</span>
+              <span class="tag-accent">Apartado argumentado</span>
+            </div>
+            <h2 class="slide-title">Impacto de la transformación digital</h2>
+          </div>
+          <div class="slide-index">11</div>
+        </div>
+
+        <div class="slide-body">
+          <div class="swiss-cols-3">
+            <div><div class="zone-label">Mejoras</div></div>
+            <div><div class="zone-label">Riesgos</div></div>
+            <div><div class="zone-label">Soluciones</div></div>
+          </div>
+        </div>
+
+        <footer class="slide-foot">
+          <div class="foot-brand"><img src="../media/logo_64x64.png" alt="" /><span>iberyRoad</span></div>
+          <span data-slide-num>12 / 12</span>
+        </footer>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

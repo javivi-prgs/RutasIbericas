@@ -6,7 +6,7 @@
 
 ## Preparación y Datos Iniciales
 - [x] Definir datos del grupo para la **Tabla 1** de `Plantilla_CoHumanAI-2.docx` (integrantes, curso/grupo, fecha de inicio y entrega).
-- [ ] Elegir el formato de la presentación visual (**12–16 diapositivas**, entendible sin exposición oral): PowerPoint, Canva, Genially o similar.
+- [x] Elegir el formato de la presentación visual (**12–16 diapositivas**, entendible sin exposición oral): plantilla HTML en `/presentacion` con exportación a PDF.
 - [ ] Aplicar las reglas transversales en todas las diapositivas:
   - [ ] 1 diapositiva = 1 idea (menos texto, más imagen).
   - [ ] Apoyo visual obligatorio en cada diapositiva (imagen, icono, gráfico, esquema, captura o mockup).
@@ -20,7 +20,7 @@
 - [x] **1. Historia y contexto:** Redactar cuándo se creó, quién la creó, dónde estaba (Zaragoza) y cómo trabajaba. *(Apoyo visual: línea del tiempo, mapa o foto)*.
 - [x] **2. Organigrama de la plantilla:** Definir los **22 trabajadores** con nombre, apellidos y puesto de trabajo, usando el mismo color por nivel jerárquico. *(Apoyo visual: organigrama)*.
 - [x] **3. Público objetivo:** Describir el perfil de las empresas locales cliente (edad, gustos, necesidades y perfil). *(Apoyo visual: tarjeta del cliente tipo)*.
-- [ ] Registrar las interacciones de la Sesión 1 en `Plantilla_CoHumanAI.docx` (Tablas 1, 2 y 4).
+- [x] Registrar las interacciones de la Sesión 1 en `Plantilla_CoHumanAI-2.docx` (Tablas 1, 2 y 4).
 
 ---
 
