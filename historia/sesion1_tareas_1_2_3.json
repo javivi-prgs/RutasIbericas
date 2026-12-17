@@ -1,0 +1,96 @@
+{
+  "sesion": "Sesión 1 · La empresa ANTES",
+  "empresa": {
+    "nombre_original": "Rutas Ibéricas",
+    "nombre_nuevo": "iberyRoad"
+  },
+  "tarea_1_historia_y_contexto": {
+    "fundacion": 2008,
+    "fundadores": [
+      "Javier Navarro",
+      "Marta Soler"
+    ],
+    "ubicacion": "Polígono Industrial Plaza, Zaragoza",
+    "actividad": "Transporte regional de mercancías por carretera",
+    "como_trabajaba_antes": [
+      "Planificación de rutas en papel",
+      "Conductores con hojas de ruta impresas",
+      "Control manual de la flota y entregas",
+      "Contratos en papel",
+      "Atención al cliente solo por teléfono"
+    ],
+    "apoyo_visual": "Línea del tiempo (2008 -> Actualidad) y mapa de Zaragoza / foto de camión o almacén"
+  },
+  "tarea_2_organigrama": {
+    "total_trabajadores": 22,
+    "niveles_jerarquicos": [
+      {
+        "nivel": 1,
+        "nombre_nivel": "Dirección",
+        "color_sugerido": "Azul oscuro",
+        "trabajadores": [
+          { "id": 1, "nombre": "Javier", "apellidos": "Navarro", "puesto": "Director General / Cofundador" },
+          { "id": 2, "nombre": "Marta", "apellidos": "Soler", "puesto": "Directora de Operaciones / Cofundadora" }
+        ]
+      },
+      {
+        "nivel": 2,
+        "nombre_nivel": "Mandos intermedios",
+        "color_sugerido": "Azul medio",
+        "trabajadores": [
+          { "id": 3, "nombre": "Carlos", "apellidos": "Mendoza", "puesto": "Jefe de Tráfico y Planificación" },
+          { "id": 4, "nombre": "Laura", "apellidos": "Gómez", "puesto": "Responsable de Logística y Flota" },
+          { "id": 5, "nombre": "Sergio", "apellidos": "Ruiz", "puesto": "Responsable Comercial y Ventas" },
+          { "id": 6, "nombre": "Elena", "apellidos": "Torres", "puesto": "Responsable de Administración y Atención al Cliente" }
+        ]
+      },
+      {
+        "nivel": 3,
+        "nombre_nivel": "Personal de oficina y soporte",
+        "color_sugerido": "Verde / Teal",
+        "trabajadores": [
+          { "id": 7, "nombre": "Pablo", "apellidos": "Serrano", "puesto": "Administrativo de Tráfico" },
+          { "id": 8, "nombre": "Lucía", "apellidos": "Martín", "puesto": "Administrativa de Facturación y Contratos" },
+          { "id": 9, "nombre": "David", "apellidos": "Ortega", "puesto": "Atención al Cliente (teléfono)" },
+          { "id": 10, "nombre": "Ana Belén", "apellidos": "Castro", "puesto": "Auxiliar de Logística y Almacén" }
+        ]
+      },
+      {
+        "nivel": 4,
+        "nombre_nivel": "Operativa / Conductores",
+        "color_sugerido": "Naranja / Gris",
+        "trabajadores": [
+          { "id": 11, "nombre": "Miguel Ángel", "apellidos": "López", "puesto": "Conductor de ruta regional" },
+          { "id": 12, "nombre": "Raúl", "apellidos": "Jiménez", "puesto": "Conductor de ruta regional" },
+          { "id": 13, "nombre": "Óscar", "apellidos": "Morales", "puesto": "Conductor de ruta regional" },
+          { "id": 14, "nombre": "Iván", "apellidos": "Delgado", "puesto": "Conductor de ruta regional" },
+          { "id": 15, "nombre": "Rubén", "apellidos": "Navarro", "puesto": "Conductor de ruta regional" },
+          { "id": 16, "nombre": "Adrián", "apellidos": "Gil", "puesto": "Conductor de ruta regional" },
+          { "id": 17, "nombre": "Diego", "apellidos": "Romero", "puesto": "Conductor de ruta regional" },
+          { "id": 18, "nombre": "Víctor", "apellidos": "Alonso", "puesto": "Conductor de ruta regional" },
+          { "id": 19, "nombre": "Hugo", "apellidos": "Domínguez", "puesto": "Conductor de ruta regional" },
+          { "id": 20, "nombre": "Álvaro", "apellidos": "Vázquez", "puesto": "Conductor de ruta regional" },
+          { "id": 21, "nombre": "Marcos", "apellidos": "Iglesias", "puesto": "Conductor de ruta regional" },
+          { "id": 22, "nombre": "Nicolás", "apellidos": "Blanco", "puesto": "Conductor de ruta regional" }
+        ]
+      }
+    ],
+    "apoyo_visual": "Diagrama de organigrama con bloques del mismo color por cada nivel jerárquico"
+  },
+  "tarea_3_publico_objetivo": {
+    "perfil": "Pymes y empresas locales de Aragón y alrededores (fábricas, distribuidoras, comercios mayoristas y sector agroalimentario)",
+    "edad_media_decisores": "35 a 60 años (gerentes o jefes de logística)",
+    "gustos_preferencias": [
+      "Trato cercano y directo",
+      "Puntualidad en las entregas",
+      "Precios competitivos",
+      "Cero complicaciones"
+    ],
+    "necesidades": [
+      "Mover mercancía regional de forma rápida y segura",
+      "Saber dónde está su pedido en cada momento",
+      "Flexibilidad para envíos urgentes o cambios de última hora"
+    ],
+    "apoyo_visual": "Tarjeta de Cliente tipo (Buyer Persona) con icono de empresa/persona, datos clave y necesidades principales"
+  }
+}

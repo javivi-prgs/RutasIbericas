@@ -17,9 +17,9 @@
 
 ## Sesión 1 · La empresa ANTES
 - [x] **0. Nuevo nombre y logo (Portada):** Nuevo nombre (`iberyRoad`) y logotipo combinado en `media/` (vertical, horizontal, full negro minimalista, solo icono, solo letras y `64x64px`; generado con IA).
-- [ ] **1. Historia y contexto:** Redactar cuándo se creó, quién la creó, dónde estaba (Zaragoza) y cómo trabajaba. *(Apoyo visual: línea del tiempo, mapa o foto)*.
-- [ ] **2. Organigrama de la plantilla:** Definir los **22 trabajadores** con nombre, apellidos y puesto de trabajo, usando el mismo color por nivel jerárquico. *(Apoyo visual: organigrama)*.
-- [ ] **3. Público objetivo:** Describir el perfil de las empresas locales cliente (edad, gustos, necesidades y perfil). *(Apoyo visual: tarjeta del cliente tipo)*.
+- [x] **1. Historia y contexto:** Redactar cuándo se creó, quién la creó, dónde estaba (Zaragoza) y cómo trabajaba. *(Apoyo visual: línea del tiempo, mapa o foto)*.
+- [x] **2. Organigrama de la plantilla:** Definir los **22 trabajadores** con nombre, apellidos y puesto de trabajo, usando el mismo color por nivel jerárquico. *(Apoyo visual: organigrama)*.
+- [x] **3. Público objetivo:** Describir el perfil de las empresas locales cliente (edad, gustos, necesidades y perfil). *(Apoyo visual: tarjeta del cliente tipo)*.
 - [ ] Registrar las interacciones de la Sesión 1 en `Plantilla_CoHumanAI.docx` (Tablas 1, 2 y 4).
 
 ---
